@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gitstat"
+version = "1.0.0"
+description = "Report activity stats for a git repository: contributors, weekday/hour patterns, most-changed files, commit streaks."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Ujjwal Bhatia" }]
+requires-python = ">=3.9"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Environment :: Console",
+    "Topic :: Software Development :: Version Control",
+    "Topic :: Utilities",
+]
+
+[project.scripts]
+gitstat = "gitstat.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["gitstat"]
